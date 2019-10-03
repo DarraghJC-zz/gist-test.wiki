@@ -16,6 +16,6 @@
     3. [![alt](https://screenshot.click/03-28-gu6mm-m49c9.jpg)](https://screenshot.click/03-28-gu6mm-m49c9.jpg)
     4. [![alt](https://screenshot.click/03-28-v62pw-m3ezt.jpg)](https://screenshot.click/03-28-v62pw-m3ezt.jpg)
 10. Add an additional field at the top called “Reviewed by:” : 
-![]( https://screenshot.click/03-30-msyn0-y65x3.jpg)
+[![alt](https://screenshot.click/03-30-msyn0-y65x3.jpg)](https://screenshot.click/03-30-msyn0-y65x3.jpg)
 11. Click “Submit new issue”
 12. Go back to the gist and add a new label called *“Moved to GitHub”*
