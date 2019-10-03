@@ -1,3 +1,7 @@
+We will be working of off [this spreadsheet](https://docs.google.com/spreadsheets/d/1MGWr-4_MIOlYB8zSA4i5HzL2RJrr6NDO0pKLBFAdmB4/edit#gid=1986004525) to move our Cacher library over to Github. Each member of Theme Support has been assigned an equal number of snippets to move over. This will allow us to lessen the workload on everyone, and get the library moved over as quickly as possible.
+
+Please use the Status column of the spreadsheet to mark the gist you're working on as "in progress" while you're working on it, and "completed" when it's been moved. The steps below will explain the full process in detail. If there are any questions, please ping @jondhi or @darraghjc on Slack.
+
 1. Create a new issue by using the “open a regular issue” link
 [![alt](https://screenshot.click/03-03-410rs-myw21.jpg)](https://screenshot.click/03-03-410rs-myw21.jpg)
 2. Assign yourself and add the appropriate labels
