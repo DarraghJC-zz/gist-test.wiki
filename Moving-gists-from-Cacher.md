@@ -13,6 +13,8 @@ Please use the Status column of the spreadsheet to mark the gist you're working 
 6. Copy the title and paste that into the gist 
 [![alt](https://screenshot.click/03-16-39d39-s6t9f.jpg)](https://screenshot.click/03-16-39d39-s6t9f.jpg)
 7. Copy the contents of the description box or the Instructions markdown (this will vary from gist to gist):  [![alt](https://screenshot.click/03-15-83zgz-wzk75.jpg)](https://screenshot.click/03-15-83zgz-wzk75.jpg)
+**Important:**
+Please also be sure to check the comments on the gist for any additions or fixes. If there are steps that need to be changed, please update the instructions in the gist accordingly. 
 8. Fill in any missing details at the top.
 9. Use Github’s markdown code highlighter syntax to add the appropriate highlight to the code samples: 
     1. [![alt](https://screenshot.click/03-20-ac1fq-4gzgp.jpg)](https://screenshot.click/03-20-ac1fq-4gzgp.jpg)
